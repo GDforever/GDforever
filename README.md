@@ -26,41 +26,8 @@
 
 ## 💰 我关注的事情
 
-- AI + 自动化带来的杠杆
+- 针对个人不管进化的agent
 
 ## 📚 最新公众号文章
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
-
-<!--
-## GitHub Activity
-
-![GitHub Contribution Graph](https://ghchart.rshah.org/GDforever)
--->
-
-<!--
-[![My Skills](https://skillicons.dev/icons?i=java,redis,rocketMq,Elastic,Mysql,springAi,python)](https://skillicons.dev)
-
-
-<p float="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=guodong96&show_icons=true&theme=radical" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guodong96&layout=compact&theme=radical" height="180" />
-</p>
-
-![](https://profile-counter.glitch.me/guodong96/count.svg)
--->
-
-<!--
-**guodong96/guodong96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
