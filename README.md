@@ -2,9 +2,9 @@
 
 #### 📍 中国安徽合肥
 
-> I build AI products and developer tools that generate real value.
+> Explore AI agent application scenarios, build personal agents and software agents, and establish interoperability between them.
 > 
-> 专注于 AI Agent产品落地，目标是把技术转化为可持续的产品与收入。
+> 探索AI Agent应用场景，构造个人agent、软件agent以及二者的互联互通。
 
 <!-- <p float="left">
   <img src="https://github-readme-stats.vercel.app/api?username=guodong96&show_icons=true" height="180" />
